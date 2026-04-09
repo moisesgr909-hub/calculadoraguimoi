@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>400</width>
+    <height>300</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>calculadoramau</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QDialog {
+    background-color: #F6F2FB; /* lila muy claro */
+    font-family: &quot;Segoe UI&quot;, Arial, sans-serif;
+    font-size: 12pt;
+}
+
+QLabel {
+    color: #4B3F72; /* lila oscuro elegante */
+    font-weight: 500;
+}
+QLabel#label_resultado {
+    color: #4B3F72; /* gris oscuro elegante */
+    font-size: 48pt;
+    font-weight: 500;
+}
+QLineEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #D6CFF0;
+    border-radius: 6px;
+    padding: 6px 8px;
+    color: #333333;
+}
+
+QLineEdit:focus {
+    border: 1px solid #A78BFA; /* lila más fuerte al enfocar */
+    background-color: #FFFFFF;
+}
+
+QPushButton {
+    background-color: #C4B5FD; /* lila suave */
+    border: none;
+    border-radius: 8px;
+    padding: 6px 12px;
+    color: #2E2A40;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background-color: #A78BFA;
+}
+
+QPushButton:pressed {
+    background-color: #8B5CF6;
+    color: #FFFFFF;
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout_3">
+   <item>
+    <layout class="QVBoxLayout" name="verticalLayout_2">
+     <item>
+      <layout class="QGridLayout" name="gridLayout">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label">
+         <property name="text">
+          <string>Numero 1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLineEdit" name="edit_numero1"/>
+       </item>
+       <item row="1" column="0">
+        <widget class="QLabel" name="label_2">
+         <property name="text">
+          <string>Numero 2</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QLineEdit" name="edit_numero2"/>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="verticalLayout">
+       <item>
+        <widget class="QPushButton" name="boton_sumar">
+         <property name="text">
+          <string>sumar</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="label_resultado">
+         <property name="font">
+          <font>
+           <weight>62</weight>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QDialog {
+    background-color: #F6F2FB; /* lila muy claro */
+    font-family: &quot;Segoe UI&quot;, Arial, sans-serif;
+    font-size: 12pt;
+}
+
+QLabel {
+    color: #4B3F72; /* lila oscuro elegante */
+    font-weight: 500;
+}
+
+QLineEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #D6CFF0;
+    border-radius: 6px;
+    padding: 6px 8px;
+    color: #333333;
+}
+
+QLineEdit:focus {
+    border: 1px solid #A78BFA; /* lila más fuerte al enfocar */
+    background-color: #FFFFFF;
+}
+
+QPushButton {
+    background-color: #C4B5FD; /* lila suave */
+    border: none;
+    border-radius: 8px;
+    padding: 6px 12px;
+    color: #2E2A40;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background-color: #A78BFA;
+}
+
+QPushButton:pressed {
+    background-color: #8B5CF6;
+    color: #FFFFFF;
+}</string>
+         </property>
+         <property name="text">
+          <string>0</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
+

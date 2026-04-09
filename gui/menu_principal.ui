@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>App Ejercicios</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* Ventana principal */
+QMainWindow {
+    background-color: #f4faf6;
+    color: #2e4d3a;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 18px;
+}
+
+/* Barra de menú */
+QMenuBar {
+    background-color: #d8efe0;
+    border-bottom: 1px solid #b6d6c2;
+}
+
+/* Items de la barra */
+QMenuBar::item {
+    background: transparent;
+    padding: 6px 12px;
+    color: #2e4d3a;
+}
+
+QMenuBar::item:selected {
+    background-color: #bfe3cd;
+}
+
+/* Menú desplegable */
+QMenu {
+    background-color: #ffffff;
+    border: 1px solid #b6d6c2;
+}
+
+/* Opciones del menú */
+QMenu::item {
+    padding: 6px 20px;
+    color: #2e4d3a;
+}
+
+QMenu::item:selected {
+    background-color: #bfe3cd;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuEjercicios">
+    <property name="title">
+     <string>Ejercicios</string>
+    </property>
+    <addaction name="actionCalculadora"/>
+    <addaction name="separator"/>
+    <addaction name="actionSalir"/>
+   </widget>
+   <addaction name="menuEjercicios"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionCalculadora">
+   <property name="text">
+    <string>Calculadora</string>
+   </property>
+  </action>
+  <action name="actionSalir">
+   <property name="text">
+    <string>Salir</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
